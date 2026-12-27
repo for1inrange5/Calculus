@@ -2,6 +2,8 @@
 
 **Calculus-Lab** adalah buku teori kalkulus interaktif berbahasa Indonesia: panduan lengkap dari aljabar paling dasar sampai siap memahami konsep teknik mesin di [Mechanical-Lab](https://for1inrange5.github.io/Mechanical-Lab/).
 
+**Situs live:** https://for1inrange5.github.io/Calculus/
+
 Materi disusun berurutan dalam 10 bab (Bab 0–9), dilengkapi **Laboratorium Grafik Statis** untuk bereksperimen dengan turunan dan integral, kartu KPI, panel penurunan live (KaTeX), kuis "Prediksi lalu Buktikan", dan progres belajar yang tersimpan di browser.
 
 ## Fitur utama
@@ -81,7 +83,7 @@ Workflow `.github/workflows/deploy.yml` sudah disiapkan (Node 24): menjalankan `
 2. Buka **Settings → Pages**, pilih **Source: GitHub Actions**.
 3. Setiap push ke `main` (atau jalankan workflow manual) akan menjalankan test, build, dan deploy.
 
-Karena `base: './'`, situs tetap berjalan di `https://<username>.github.io/<nama-repo>/`.
+Karena `base: './'`, situs tetap berjalan di sub-path GitHub Pages. Untuk repositori ini situsnya sudah aktif di https://for1inrange5.github.io/Calculus/.
 
 ## Struktur proyek
 
