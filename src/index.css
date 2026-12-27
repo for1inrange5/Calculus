@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0f0f10;
+    color: #ededed;
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  #root {
+    min-height: 100vh;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: rgba(56, 189, 248, 0.28);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+  }
+
+  button,
+  a,
+  input {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    font: inherit;
+  }
+}
+
+@layer components {
+  /* ----- KaTeX: rapi di dalam kartu dan bisa digulir horizontal bila rumus panjang ----- */
+  .tex-display {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 2px 4px;
+    scrollbar-width: thin;
+  }
+
+  .tex-display .katex-display {
+    margin: 0.2rem 0;
+  }
+
+  .tex-display .katex {
+    font-size: 1.06em;
+  }
+
+  @media (max-width: 640px) {
+    .tex-display .katex {
+      font-size: 0.96em;
+    }
+  }
+
+  .tex-inline .katex {
+    font-size: 1.04em;
+  }
+
+  .tex-inline {
+    white-space: normal;
+  }
+
+  /* Fallback HTML/CSS bila KaTeX gagal (kelas .tf-*). */
+  .tf-display {
+    text-align: center;
+    padding: 0.35rem 0;
+    font-family: KaTeX_Main, Georgia, 'Times New Roman', serif;
+    font-size: 1.05rem;
+    color: #ededed;
+  }
+
+  .tf-frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 0.3em;
+    line-height: 1.15;
+  }
+
+  .tf-frac > .tf-num {
+    border-bottom: 1px solid currentColor;
+    padding: 0 0.25em 0.12em;
+    text-align: center;
+  }
+
+  .tf-frac > .tf-den {
+    padding-top: 0.12em;
+    text-align: center;
+  }
+
+  .tf-raw {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.9em;
+    color: #d0d0d4;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* ----- Slider kustom (target sentuh 40px) ----- */
+  input[type='range'].range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 40px;
+    background: transparent;
+    cursor: pointer;
+    accent-color: #38bdf8;
+  }
+
+  input[type='range'].range::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(237, 237, 237, 0.14);
+  }
+
+  input[type='range'].range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    margin-top: -7px;
+    border-radius: 50%;
+    background: #38bdf8;
+    border: 3px solid #0f0f10;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.45);
+  }
+
+  input[type='range'].range::-moz-range-track {
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(237, 237, 237, 0.14);
+  }
+
+  input[type='range'].range::-moz-range-progress {
+    height: 4px;
+    border-radius: 999px;
+    background: #38bdf8;
+  }
+
+  input[type='range'].range::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #38bdf8;
+    border: 3px solid #0f0f10;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.45);
+  }
+
+  input[type='range'].range:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 0;
+    border-radius: 8px;
+  }
+
+  /* Sembunyikan scrollbar horizontal pada chip mobile tanpa menghilangkan fungsinya. */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer utilities {
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Hormati preferensi pengguna: matikan transisi/easing CSS saat reduced motion aktif. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Scrollbar gelap tipis untuk area yang bisa digulir (sidebar, panel rumus). */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(237, 237, 237, 0.18) transparent;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
