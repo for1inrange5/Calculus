@@ -1,6 +1,6 @@
-# Calculus-Lab
+# Calculus
 
-**Calculus-Lab** adalah buku teori kalkulus interaktif berbahasa Indonesia: panduan lengkap dari aljabar paling dasar sampai siap memahami konsep teknik mesin di [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/) — simulasi web interaktif untuk mempelajari Control Volume, Control Surface, neraca massa, Momentum Flow, dan Power Balance.
+**Calculus** adalah buku teori kalkulus interaktif berbahasa Indonesia: panduan lengkap dari aljabar paling dasar sampai siap memahami konsep teknik mesin di [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/) — simulasi web interaktif untuk mempelajari Control Volume, Control Surface, neraca massa, Momentum Flow, dan Power Balance.
 
 **Situs live:** https://for1inrange5.github.io/Calculus/
 
