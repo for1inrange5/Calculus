@@ -10,7 +10,7 @@
  *   lead, p, h, formula, callout, list, steps, table, example, labCta, actions, bridge, keyPoints
  */
 
-import { MECHANICAL_LAB_URL } from './bridge.js';
+import { VIRTMECH_LAB_URL } from './bridge.js';
 
 const r = String.raw;
 
@@ -41,12 +41,12 @@ export const CHAPTERS = [
     title: 'Peta & Cara Belajar',
     shortTitle: 'Peta & cara belajar',
     summary:
-      'Kenali tujuan buku ini, alur belajarnya, dan hubungan kalkulus dengan rumus-rumus di Mechanical-Lab.',
+      'Kenali tujuan buku ini, alur belajarnya, dan hubungan kalkulus dengan rumus-rumus di VirtMech-Lab.',
     minutes: 4,
     blocks: [
       {
         type: 'lead',
-        text: 'Selamat datang di **Calculus-Lab**. Buku ini menuntunmu dari aljabar paling dasar sampai bisa membaca rumus-rumus kalkulus yang dipakai di Mechanical-Lab: neraca massa control volume, momentum flow, sampai persamaan roket.',
+        text: 'Selamat datang di **Calculus-Lab**. Buku ini menuntunmu dari aljabar paling dasar sampai bisa membaca rumus-rumus kalkulus yang dipakai di VirtMech-Lab: Control Volume, Control Surface, neraca massa, Momentum Flow, persamaan roket, sampai Power Balance.',
       },
       {
         type: 'p',
@@ -66,14 +66,14 @@ export const CHAPTERS = [
           },
           {
             title: 'Jembatan ke mesin',
-            text: 'Memakai turunan dan integral untuk membaca control volume, momentum, dan persamaan roket Tsiolkovsky di Mechanical-Lab.',
+            text: 'Memakai turunan dan integral untuk membaca control volume, momentum, persamaan roket Tsiolkovsky, dan neraca daya hidrolik di VirtMech-Lab.',
           },
         ],
       },
       { type: 'h', text: 'Kenapa kalkulus penting untuk teknik mesin?' },
       {
         type: 'p',
-        text: 'Hampir semua rumus di Mechanical-Lab menjawab dua pertanyaan: **berapa cepat sesuatu berubah?** dan **berapa banyak yang terkumpul?** Contohnya, neraca massa control volume $\\dfrac{dm_{CV}}{dt} = \\dot m_{in} - \\dot m_{out}$ memakai turunan di sisi kiri, sedangkan persamaan roket $\\Delta v = v_e \\ln(m_0/m)$ lahir dari integral.',
+        text: 'Hampir semua rumus di VirtMech-Lab menjawab dua pertanyaan: **berapa cepat sesuatu berubah?** dan **berapa banyak yang terkumpul?** Contohnya, neraca massa control volume $\\dfrac{dm_{CV}}{dt} = \\dot m_{in} - \\dot m_{out}$ memakai turunan di sisi kiri, sedangkan persamaan roket $\\Delta v = v_e \\ln(m_0/m)$ lahir dari integral.',
       },
       {
         type: 'callout',
@@ -351,7 +351,7 @@ export const CHAPTERS = [
         type: 'callout',
         tone: 'engine',
         title: 'Di mesin',
-        text: 'Grafik $m(t)$ seperti ini adalah cara paling langsung membaca isi control volume. Di Mechanical-Lab, tinggi fluida di tangki adalah $m_{CV}(t)$; laju perubahan tinggi itu ditulis $dm_{CV}/dt$.',
+        text: 'Grafik $m(t)$ seperti ini adalah cara paling langsung membaca isi control volume. Di VirtMech-Lab, tinggi fluida di tangki adalah $m_{CV}(t)$; laju perubahan tinggi itu ditulis $dm_{CV}/dt$.',
       },
       {
         type: 'labCta',
@@ -791,13 +791,13 @@ export const CHAPTERS = [
       },
       {
         type: 'p',
-        text: 'Jadi kalau di Mechanical-Lab kamu melihat $\\dot m_{in}$, itu sama dengan $dm_{in}/dt$: laju massa yang masuk. Kalau melihat $\\dot{\\vec P}_{out}$, itu laju momentum yang keluar. Titik di atas hanyalah cara singkat menulis "turunan terhadap waktu".',
+        text: 'Jadi kalau di VirtMech-Lab kamu melihat $\\dot m_{in}$, itu sama dengan $dm_{in}/dt$: laju massa yang masuk. Kalau melihat $\\dot{\\vec P}_{out}$, itu laju momentum yang keluar. Titik di atas hanyalah cara singkat menulis "turunan terhadap waktu".',
       },
       {
         type: 'callout',
         tone: 'engine',
         title: 'Di mesin',
-        text: 'Neraca massa control volume di Mechanical-Lab ditulis $dm_{CV}/dt = \\dot m_{in} - \\dot m_{out}$. Sisi kiri adalah turunan (berapa cepat massa di dalam CV berubah); sisi kanan adalah selisih laju aliran massa masuk dan keluar.',
+        text: 'Neraca massa control volume di VirtMech-Lab ditulis $dm_{CV}/dt = \\dot m_{in} - \\dot m_{out}$. Sisi kiri adalah turunan (berapa cepat massa di dalam CV berubah); sisi kanan adalah selisih laju aliran massa masuk dan keluar.',
       },
       {
         type: 'labCta',
@@ -1136,7 +1136,7 @@ export const CHAPTERS = [
         type: 'callout',
         tone: 'engine',
         title: 'Di mesin',
-        text: 'FTC adalah alasan kita bebas memilih sudut pandang di Mechanical-Lab: mau menghitung perubahan massa dari selisih laju aliran (turunan), atau menghitung massa dari riwayat aliran (integral). Keduanya memberi jawaban yang sama.',
+        text: 'FTC adalah alasan kita bebas memilih sudut pandang di VirtMech-Lab: mau menghitung perubahan massa dari selisih laju aliran (turunan), atau menghitung massa dari riwayat aliran (integral). Keduanya memberi jawaban yang sama.',
       },
       {
         type: 'labCta',
@@ -1193,7 +1193,7 @@ export const CHAPTERS = [
     blocks: [
       {
         type: 'lead',
-        text: 'Di Mechanical-Lab, beberapa rumus memakai persamaan diferensial dan turunan parsial. Kita tidak perlu mempelajari seluruh teori ODE atau kalkulus multivariabel—cukup mengenali idenya dan cara membacanya.',
+        text: 'Di VirtMech-Lab, beberapa rumus memakai persamaan diferensial dan turunan parsial. Kita tidak perlu mempelajari seluruh teori ODE atau kalkulus multivariabel—cukup mengenali idenya dan cara membacanya.',
       },
       { type: 'h', text: 'Persamaan diferensial orde-1' },
       {
@@ -1271,7 +1271,7 @@ export const CHAPTERS = [
         type: 'callout',
         tone: 'engine',
         title: 'Di mesin',
-        text: 'Di Mechanical-Lab, $\\partial/\\partial t$ muncul saat membicarakan perubahan lokal di dalam CV, sedangkan $d/dt$ muncul saat menghitung laju total besaran CV seperti $dm_{CV}/dt$ dan $d\\vec P_{CV}/dt$.',
+        text: 'Di VirtMech-Lab, $\\partial/\\partial t$ muncul saat membicarakan perubahan lokal di dalam CV, sedangkan $d/dt$ muncul saat menghitung laju total besaran CV seperti $dm_{CV}/dt$ dan $d\\vec P_{CV}/dt$.',
       },
       { type: 'h', text: 'Intuisi integral volume dan integral permukaan' },
       { type: 'p', text: 'Kita sudah melihat integral volume untuk massa:' },
@@ -1305,7 +1305,7 @@ export const CHAPTERS = [
       { type: 'formula', tex: r`\dot m = \iint_{CS} \rho\,\vec v \cdot \hat n\,dA` },
       {
         type: 'p',
-        text: 'Di Mechanical-Lab, besaran seperti $\\dot m_{in}$ dan $\\dot m_{out}$ adalah hasil integral fluks semacam ini pada permukaan masuk dan keluar CV.',
+        text: 'Di VirtMech-Lab, besaran seperti $\\dot m_{in}$ dan $\\dot m_{out}$ adalah hasil integral fluks semacam ini pada permukaan masuk dan keluar CV.',
       },
       {
         type: 'labCta',
@@ -1354,15 +1354,15 @@ export const CHAPTERS = [
   },
   {
     id: 9,
-    title: 'Jembatan ke Mechanical-Lab',
-    shortTitle: 'Jembatan ke Mechanical-Lab',
+    title: 'Jembatan ke VirtMech-Lab',
+    shortTitle: 'Jembatan ke VirtMech-Lab',
     summary:
-      'Tabel lengkap dan penjelasan per skenario: tangki statis, pipa rem hidrolik, piston bergerak, jet & elbow, serta roket (moving CV).',
-    minutes: 10,
+      'Tabel lengkap dan penjelasan per skenario: tangki statis, pipa rem hidrolik 4 roda, piston bergerak, jet & elbow, roket (moving CV), serta pompa & silinder hidrolik (Power Balance).',
+    minutes: 12,
     blocks: [
       {
         type: 'lead',
-        text: 'Saatnya panen. Semua yang sudah kamu pelajari—kemiringan, turunan, integral, ODE—dipakai di lima skenario Mechanical-Lab. Mari kita bedah satu per satu rumusnya.',
+        text: 'Saatnya panen. Semua yang sudah kamu pelajari—kemiringan, radian, turunan, integral, dan ODE—dipakai di enam skenario VirtMech-Lab. Mari kita bedah satu per satu rumusnya.',
       },
       {
         type: 'p',
@@ -1395,7 +1395,7 @@ export const CHAPTERS = [
       },
       {
         type: 'p',
-        text: 'Situasinya berbeda jika ada **gelembung udara** yang ikut terkompresi. Volume gelembung bisa menyusut saat tekanan naik, dan massa jenis udara berubah terhadap tekanan. Maka $d(\\rho V)/dt \\neq 0$: massa jenis atau volume berubah terhadap waktu. Di sinilah turunan dan aturan hasil kali dipakai untuk menjelaskan mengapa rem terasa "kenyal" saat ada udara.',
+        text: 'Situasinya berbeda jika ada **kebocoran** pada manifold rem 4 roda (FL, FR, BL, BR) atau **gelembung udara** yang ikut terkompresi. Volume gelembung bisa menyusut saat tekanan naik, dan massa jenis udara berubah terhadap tekanan. Maka $d(\\rho V)/dt \\neq 0$: massa jenis atau volume berubah terhadap waktu. Di sinilah turunan dan aturan hasil kali dipakai untuk menjelaskan mengapa rem terasa "kenyal" saat ada udara.',
       },
       {
         type: 'callout',
@@ -1424,7 +1424,7 @@ export const CHAPTERS = [
       },
       {
         type: 'p',
-        text: 'Untuk aliran tunak (steady) di dalam CV, $d\\vec P_{CV}/dt = 0$, sehingga gaya total pada CV sama dengan selisih momentum keluar dan momentum masuk. Karena besaran-besaran ini vektor, jumlah gayanya dihitung per komponen (misalnya $x$ dan $y$) di Mechanical-Lab.',
+        text: 'Untuk aliran tunak (steady) di dalam CV, $d\\vec P_{CV}/dt = 0$, sehingga gaya total pada CV sama dengan selisih momentum keluar dan momentum masuk. Karena besaran-besaran ini vektor, jumlah gayanya dihitung per komponen (misalnya $x$ dan $y$) di VirtMech-Lab—baik pada sub-mode jet ke pelat/Pelton maupun belokan pipa (elbow 45°/90°/135°).',
       },
       {
         type: 'formula',
@@ -1452,20 +1452,37 @@ export const CHAPTERS = [
         type: 'p',
         text: 'Langkah terakhir memakai aturan integral $\\int (1/m)\\,dm = \\ln|m|$. Hasilnya, perubahan kecepatan $\\Delta v$ hanya bergantung pada kecepatan semburan $v_e$ dan rasio massa awal terhadap massa akhir $m_0/m$.',
       },
+      { type: 'h', text: '6. Pompa & silinder hidrolik (Power Balance)' },
+      {
+        type: 'formula',
+        tex: r`\sum P_{in} = \sum P_{out} + \sum P_{loss} + \frac{dE_{stored}}{dt}`,
+      },
+      {
+        type: 'p',
+        text: 'Skenario keenam di VirtMech-Lab (mengacu pada contoh I–III MIT PSDAM Lab) menerapkan prinsip laju energi atau **daya**. Suku $dE_{stored}/dt$ adalah turunan energi yang tersimpan terhadap waktu. Pada operasi tunak, $dE_{stored}/dt = 0$, sehingga daya masuk sama dengan daya keluar ditambah rugi daya $P_{loss}$.',
+      },
+      {
+        type: 'formula',
+        tex: r`P_{poros} = T\omega, \qquad P_{cyl} = F_{cyl}\,v_{cyl} = A_{cyl}(p_3 - p_4)\,v_{cyl}`,
+      },
+      {
+        type: 'p',
+        text: 'Di sini radian dari Bab 1 langsung terpakai: kecepatan sudut poros $\\omega$ wajib diubah dari rpm ke rad/s agar $T\\omega$ menghasilkan satuan daya yang benar. Sementara itu, kontinuitas debit $Q = A_{cyl}v_{cyl} = \\omega D$ (dengan perpindahan pompa/motor $D$ per radian, atau $\\omega D/(2\\pi)$ bila $D$ per putaran) menghubungkan pompa, motor, dan silinder. Dengan memasang pengukur tekanan $p_1$–$p_5$ pada Ex III, kita juga dapat memilih CS lokal untuk menghitung rugi pencekikan katup $(p_3 - p_4)Q$.',
+      },
       {
         type: 'callout',
         tone: 'engine',
-        title: 'Cara membaca rumus Mechanical-Lab',
+        title: 'Cara membaca rumus VirtMech-Lab',
         text: '1) Tanyakan: ini turunan (laju) atau integral (total)? 2) Tentukan besaran mana yang dianggap konstan. 3) Ingat arti tanda: positif menambah, negatif mengurangi. 4) Untuk besaran vektor, kerjakan per komponen.',
       },
       {
         type: 'p',
-        text: 'Sekarang buka situs Mechanical-Lab dan coba baca kelima skenario dengan bekal ini. Kalau ada rumus yang terasa asing, kembali ke bab yang relevan—biasanya jawabannya ada di aturan turunan (Bab 5), aturan integral (Bab 6), atau FTC (Bab 7).',
+        text: 'Sekarang buka situs VirtMech-Lab dan coba baca keenam skenario dengan bekal ini. Kalau ada rumus yang terasa asing, kembali ke bab yang relevan—biasanya jawabannya ada di aturan turunan (Bab 5), aturan integral (Bab 6), atau FTC (Bab 7).',
       },
       {
         type: 'actions',
         items: [
-          { label: 'Buka Mechanical-Lab', href: MECHANICAL_LAB_URL, external: true, variant: 'primary', icon: 'ExternalLink' },
+          { label: 'Buka VirtMech-Lab', href: VIRTMECH_LAB_URL, external: true, variant: 'primary', icon: 'ExternalLink' },
           { label: 'Ulangi Lab Turunan', preset: { mode: 'derivative' }, icon: 'ChartLine' },
           { label: 'Ulangi Lab Integral', preset: { mode: 'integral' }, icon: 'ChartArea' },
         ],
@@ -1473,12 +1490,13 @@ export const CHAPTERS = [
       {
         type: 'keyPoints',
         items: [
-          'Lima skenario Mechanical-Lab semuanya bertumpu pada turunan (laju) dan integral (akumulasi).',
+          'Keenam skenario VirtMech-Lab bertumpu pada turunan (laju), integral (akumulasi), dan neraca besaran di batas CS.',
           'Tangki statis: $dm_{CV}/dt = \\dot m_{in} - \\dot m_{out}$.',
-          'Pipa rem: $d(\\rho V)/dt$ nol untuk fluida inkompresibel, tidak nol saat ada udara terkompresi.',
+          'Pipa rem (4 roda): $d(\\rho V)/dt$ nol untuk fluida inkompresibel, tidak nol saat ada udara terkompresi.',
           'Piston: $dV_{CV}/dt = A_p v_p$.',
           'Jet dan elbow: $\\sum \\vec F = d\\vec P_{CV}/dt + \\dot{\\vec P}_{out} - \\dot{\\vec P}_{in}$.',
           'Roket: $a = dv/dt = F/m(t)$ dan $\\Delta v = v_e \\ln(m_0/m)$.',
+          'Pompa & silinder hidrolik: $\\sum P_{in} = \\sum P_{out} + \\sum P_{loss} + dE_{stored}/dt$ dengan $P_{poros} = T\\omega$ dan $P_{cyl} = F_{cyl}v_{cyl}$.',
         ],
       },
     ],

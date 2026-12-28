@@ -3,7 +3,7 @@ import Tex from './Tex.jsx';
 import BridgeTable from './BridgeTable.jsx';
 import LucideIcon from './LucideIcon.jsx';
 import { buildLabHref } from '../lib/route.js';
-import { MECHANICAL_LAB_URL } from '../data/bridge.js';
+import { VIRTMECH_LAB_URL } from '../data/bridge.js';
 
 const CALLOUT_STYLE = {
   idea: { icon: 'Lightbulb', color: 'text-accent' },
@@ -479,13 +479,13 @@ export default function ChapterView({
             </a>
           ) : (
             <a
-              href={MECHANICAL_LAB_URL}
+              href={VIRTMECH_LAB_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="flex min-h-[64px] flex-col justify-center rounded-xl border border-accent/30 bg-accent/10 px-4 py-3 transition-colors duration-150 hover:border-accent/60 hover:bg-accent/15 sm:items-end sm:text-right"
             >
               <span className="inline-flex items-center gap-1.5 text-[11.5px] text-accent">
-                Lanjut ke Mechanical-Lab
+                Lanjut ke VirtMech-Lab
                 <LucideIcon name="ExternalLink" size={13} />
               </span>
               <span className="mt-1 text-sm font-medium text-ink">

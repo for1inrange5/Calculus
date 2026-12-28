@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { CHAPTERS } from './data/chapters.js';
-import { MECHANICAL_LAB_URL } from './data/bridge.js';
+import { VIRTMECH_LAB_URL } from './data/bridge.js';
 import { parseRoute, serializeLab } from './lib/route.js';
 import { clearProgress, emptyProgress, loadProgress, saveProgress } from './lib/storage.js';
 import { useIsDesktop } from './lib/useMediaQuery.js';
@@ -142,12 +142,12 @@ export default function App() {
           <div className="flex flex-col gap-1.5 border-t border-hairline pt-4 text-xs leading-relaxed text-inkDim sm:flex-row sm:items-center sm:justify-between">
             <p>Calculus-Lab — buku teori kalkulus interaktif berbahasa Indonesia.</p>
             <a
-              href={MECHANICAL_LAB_URL}
+              href={VIRTMECH_LAB_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-[40px] w-fit items-center gap-1.5 text-accent transition-colors duration-150 hover:underline"
             >
-              Pendamping resmi Mechanical-Lab
+              Pendamping resmi VirtMech-Lab
               <LucideIcon name="ExternalLink" size={13} />
             </a>
           </div>

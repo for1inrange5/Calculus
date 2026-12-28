@@ -1,25 +1,25 @@
-import { BRIDGE_ROWS, MECHANICAL_LAB_URL } from '../data/bridge.js';
+import { BRIDGE_ROWS, VIRTMECH_LAB_URL } from '../data/bridge.js';
 import Tex from './Tex.jsx';
 import LucideIcon from './LucideIcon.jsx';
 
 /**
- * Tabel + kartu responsif yang menghubungkan rumus Mechanical-Lab ke ide kalkulus.
+ * Tabel + kartu responsif yang menghubungkan rumus VirtMech-Lab ke ide kalkulus.
  */
 export default function BridgeTable() {
   return (
     <section
       className="my-6 overflow-hidden rounded-xl border border-hairline bg-bgCard"
-      aria-label="Tabel jembatan ke Mechanical-Lab"
+      aria-label="Tabel jembatan ke VirtMech-Lab"
     >
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-hairline px-4 py-3">
-        <h3 className="text-sm font-semibold text-ink">Peta rumus Mechanical-Lab ke kalkulus</h3>
+        <h3 className="text-sm font-semibold text-ink">Peta rumus VirtMech-Lab ke kalkulus</h3>
         <a
-          href={MECHANICAL_LAB_URL}
+          href={VIRTMECH_LAB_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-2 text-xs font-medium text-accent transition-colors duration-150 hover:bg-accent/10"
         >
-          Buka Mechanical-Lab
+          Buka VirtMech-Lab
           <LucideIcon name="ExternalLink" size={13} />
         </a>
       </div>
@@ -33,7 +33,7 @@ export default function BridgeTable() {
                 Skenario
               </th>
               <th scope="col" className="w-[33%] px-4 py-2.5 font-medium">
-                Rumus di Mechanical-Lab
+                Rumus di VirtMech-Lab
               </th>
               <th scope="col" className="px-4 py-2.5 font-medium">
                 Jembatan kalkulus

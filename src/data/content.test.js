@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import katex from 'katex';
 import { CHAPTERS } from './chapters.js';
-import { BRIDGE_ROWS, MECHANICAL_LAB_URL } from './bridge.js';
+import { BRIDGE_ROWS, VIRTMECH_LAB_URL } from './bridge.js';
 import { texFallbackHtml } from './texFallback.js';
 
 /** Mengumpulkan semua potongan TeX dari sebuah string bergaya RichText. */
@@ -124,25 +124,26 @@ describe('konten kurikulum', () => {
     expect(ctaCount).toBeGreaterThanOrEqual(8);
   });
 
-  it('Bab 9 memuat tabel jembatan kelima skenario dan tautan keluar Mechanical-Lab', () => {
-    expect(BRIDGE_ROWS.map((row) => row.no)).toEqual([1, 2, 3, 4, 5]);
+  it('Bab 9 memuat tabel jembatan keenam skenario dan tautan keluar VirtMech-Lab', () => {
+    expect(BRIDGE_ROWS.map((row) => row.no)).toEqual([1, 2, 3, 4, 5, 6]);
     expect(BRIDGE_ROWS.map((row) => row.scenario)).toEqual([
       'Tangki statis',
       'Pipa rem hidrolik',
       'Piston bergerak',
       'Jet & elbow',
       'Roket (Moving CV)',
+      'Pompa & silinder hidrolik',
     ]);
-    expect(MECHANICAL_LAB_URL).toBe('https://for1inrange5.github.io/Mechanical-Lab/');
+    expect(VIRTMECH_LAB_URL).toBe('https://for1inrange5.github.io/VirtMech-Lab/');
 
     const chapter9 = CHAPTERS[9];
     expect(chapter9.blocks.some((block) => block.type === 'bridge')).toBe(true);
     const actions = chapter9.blocks.find((block) => block.type === 'actions');
     const external = actions.items.find((item) => item.external);
-    expect(external.href).toBe(MECHANICAL_LAB_URL);
+    expect(external.href).toBe(VIRTMECH_LAB_URL);
     expect(external.target).toBeUndefined();
     const text = JSON.stringify(chapter9);
-    expect(text).toContain(MECHANICAL_LAB_URL);
+    expect(text).toContain(VIRTMECH_LAB_URL);
   });
 
   it('fallback TeX menghasilkan HTML aman dan tidak memakai kelas katex-error', () => {

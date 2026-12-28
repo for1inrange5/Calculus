@@ -1,6 +1,6 @@
 # Calculus-Lab
 
-**Calculus-Lab** adalah buku teori kalkulus interaktif berbahasa Indonesia: panduan lengkap dari aljabar paling dasar sampai siap memahami konsep teknik mesin di [Mechanical-Lab](https://for1inrange5.github.io/Mechanical-Lab/).
+**Calculus-Lab** adalah buku teori kalkulus interaktif berbahasa Indonesia: panduan lengkap dari aljabar paling dasar sampai siap memahami konsep teknik mesin di [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/) — simulasi web interaktif untuk mempelajari Control Volume, Control Surface, neraca massa, Momentum Flow, dan Power Balance.
 
 **Situs live:** https://for1inrange5.github.io/Calculus/
 
@@ -8,7 +8,7 @@ Materi disusun berurutan dalam 10 bab (Bab 0–9), dilengkapi **Laboratorium Gra
 
 ## Fitur utama
 
-- **Kurikulum utuh Bab 0–9**: peta belajar, prasyarat aljabar & geometri, fungsi & grafik, laju rata-rata, limit, turunan & notasi teknik, integral & jumlah Riemann, Teorema Dasar Kalkulus, ODE ringan & kalkulus multivariabel, serta jembatan ke lima skenario Mechanical-Lab.
+- **Kurikulum utuh Bab 0–9**: peta belajar, prasyarat aljabar & geometri, fungsi & grafik, laju rata-rata, limit, turunan & notasi teknik, integral & jumlah Riemann, Teorema Dasar Kalkulus, ODE ringan & kalkulus multivariabel, serta jembatan ke enam skenario VirtMech-Lab (termasuk neraca daya pompa & silinder hidrolik).
 - **Laboratorium Grafik Statis**:
   - **Mode Turunan (`dm/dt`)**: kurva `m(t)`, titik `P₁`/`P₂`, segitiga `Δt`/`Δm`, garis sekan, garis singgung, tangki mini, dan grafik pasangan laju sesaat.
   - **Mode Integral (`∫ ṁ dt`)**: luas eksak bertanda, balok jumlah Riemann (Kiri/Tengah/Kanan, `N = 2..64`), garis nol, garis batas `t`, tangki mini dengan acuan `m₀`, dan grafik pasangan massa `m(t)`.
@@ -104,7 +104,7 @@ src/
     useMediaQuery.js   # useIsDesktop (>= 1024px), usePrefersReducedMotion
   data/
     chapters.js        # konten murni Bab 0–9 + preset + soal prediksi
-    bridge.js          # pemetaan rumus ke 5 skenario Mechanical-Lab
+    bridge.js          # pemetaan rumus ke 6 skenario VirtMech-Lab
     texFallback.js     # fallback HTML/CSS bila KaTeX gagal
   math/
     calculus.js        # fungsi murni kurva, turunan, integral, Riemann, niceScale, easing
@@ -142,4 +142,4 @@ src/
 
 ## Lisensi & kredit
 
-Proyek pembelajaran mandiri ini dibuat sebagai pendamping [Mechanical-Lab](https://for1inrange5.github.io/Mechanical-Lab/). Materi disusun untuk memahami konsep, bukan menggantikan buku teks atau kuliah.
+Proyek pembelajaran mandiri ini dibuat sebagai pendamping [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/) — simulasi web interaktif Control Volume, Control Surface, neraca massa, Momentum Flow, dan Power Balance. Materi disusun untuk memahami konsep, bukan menggantikan buku teks atau kuliah.

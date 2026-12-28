@@ -1,15 +1,15 @@
-# PROMPT.md — Blueprint Web Mandiri **Calculus-Lab** (Prasyarat untuk Mechanical-Lab)
+# PROMPT.md — Blueprint Web Mandiri **Calculus-Lab** (Prasyarat untuk VirtMech-Lab)
 
-Salin seluruh isi blok prompt di bawah ini ke sesi/repo baru untuk membangun web pembelajaran kalkulus **dari nol sampai siap memahami teknik mesin** (pendamping resmi [Mechanical-Lab](https://for1inrange5.github.io/Mechanical-Lab/)).
+Salin seluruh isi blok prompt di bawah ini ke sesi/repo baru untuk membangun web pembelajaran kalkulus **dari nol sampai siap memahami teknik mesin** (pendamping resmi [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/) — simulasi web interaktif Control Volume, Control Surface, neraca massa, Momentum Flow, dan Power Balance).
 
 ---
 
 ```markdown
-Kamu diminta membangun web pembelajaran interaktif berbahasa Indonesia bernama **Calculus-Lab** (repo terpisah dari Mechanical-Lab) sebagai **panduan kalkulus lengkap dari nol sampai siap memahami konsep teknik mesin** (MIT 2.000: Control Volume, Control Surface, neraca massa, Momentum Flow, dan persamaan roket).
+Kamu diminta membangun web pembelajaran interaktif berbahasa Indonesia bernama **Calculus-Lab** (repo terpisah dari VirtMech-Lab) sebagai **panduan kalkulus lengkap dari nol sampai siap memahami konsep teknik mesin** (MIT 2.000 & PSDAM Lab: Control Volume, Control Surface, neraca massa, Momentum Flow, persamaan roket, dan Power Balance).
 
 ## 1. Tujuan & Filosofi Produk
 
-- **Pengguna:** pelajar mandiri, mahasiswa teknik baru, dan siapa pun yang belum paham kalkulus tapi ingin bisa membaca seluruh rumus di [Mechanical-Lab](https://for1inrange5.github.io/Mechanical-Lab/) tanpa bingung.
+- **Pengguna:** pelajar mandiri, mahasiswa teknik baru, dan siapa pun yang belum paham kalkulus tapi ingin bisa membaca seluruh rumus di [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/) tanpa bingung.
 - **Karakter utama: buku teori interaktif yang tenang.**
   - **Tidak ada animasi otomatis berulang** (tidak ada play/pause atau angka bergerak sendiri saat halaman diam).
   - Transisi/easing visual harus sangat ringan dan singkat (~150–200 ms) **hanya** saat pengguna menggeser slider, memilih kurva, atau menekan tombol contoh dari bab teori — lalu langsung berhenti total.
@@ -24,7 +24,7 @@ Kamu diminta membangun web pembelajaran interaktif berbahasa Indonesia bernama *
 - **Format angka Indonesia:** koma desimal (`64,1`), tanda minus tipografis (`−`), angka wajib `tabular-nums`. Semua notasi matematika dirender lewat komponen `Tex` (KaTeX `renderToString`) dengan tabel fallback HTML/CSS bila KaTeX gagal.
 - **Bahasa:** seluruh teks UI berbahasa Indonesia yang jelas, santai-rapi, dan bebas jargon tanpa penjelasan.
 
-## 3. Sistem Desain (Selaras dengan Mechanical-Lab)
+## 3. Sistem Desain (Selaras dengan VirtMech-Lab)
 
 Gunakan estetika instrumen gelap (**graphite**):
 
@@ -51,13 +51,14 @@ Susun materi menjadi **navigasi bab berurutan** (sidebar di desktop `>=1024px`, 
 7. **6. Integral & Jumlah Riemann (`∫ ṁ dt`)** — masalah kebalikan (dari laju ke total akumulasi), membagi waktu menjadi `N` balok tipis (`Δt = t/N`), perbandingan **aturan titik kiri / tengah / kanan**, luas bertanda (positif menambah, negatif mengurangi), aturan integral dasar (konstanta, pangkat, `sin`/`cos`, `1/t → ln|t|`), dan perluasan ke integral ruang `m_CV = ∫ ρ dV`.
 8. **7. Teorema Dasar Kalkulus (FTC)** — bukti intuitif bahwa turunan dan integral saling membalikkan: `m(t) = m₀ + ∫₀ᵗ ṁ(τ) dτ ⇔ dm/dt = ṁ(t)`. Tunjukkan hubungan visual sinkron antara puncak/lembah `m(t)` dan perpotongan nol `ṁ(t)`.
 9. **8. Pengantar ODE Ringan & Kalkulus Multivariabel** *(seperlunya untuk teknik mesin)* — persamaan diferensial orde-1 sederhana (contoh: tangki/kompresi udara `τ dm/dt + m = m_target` atau percepatan roket `m dv/dt = F`), beda turunan biasa `d/dt` vs parsial `∂/∂t`, serta intuisi integral volume (`∭ dV`) dan integral permukaan (`∬ v·n dA`).
-10. **9. Jembatan ke Mechanical-Lab** — tabel lengkap + penjelasan per skenario yang menghubungkan rumus di Calculus-Lab langsung ke 5 skenario di [Mechanical-Lab](https://for1inrange5.github.io/Mechanical-Lab/):
+10. **9. Jembatan ke VirtMech-Lab** — tabel lengkap + penjelasan per skenario yang menghubungkan rumus di Calculus-Lab langsung ke 6 skenario di [VirtMech-Lab](https://for1inrange5.github.io/VirtMech-Lab/):
     - `1. Tangki statis`: `dm_CV/dt = ṁ_in − ṁ_out`
-    - `2. Pipa rem hidrolik`: `d(ρV)/dt` (nol saat inkompresibel, `≠ 0` saat gelembung udara terkompresi)
+    - `2. Pipa rem hidrolik (4 roda)`: `d(ρV)/dt` (nol saat inkompresibel, `≠ 0` saat gelembung udara terkompresi)
     - `3. Piston bergerak`: `dV_CV/dt = A_p · v_p`
     - `4. Jet & Elbow`: `ΣF⃗ = dP⃗_CV/dt + Ṗ⃗_out − Ṗ⃗_in`
     - `5. Roket (Moving CV)`: `a = dv/dt = F/m(t)` dan integral Tsiolkovsky `Δv = v_e ln(m₀/m)`
-    Sertakan tautan keluar ke situs live Mechanical-Lab (`target="_blank" rel="noopener noreferrer"`).
+    - `6. Pompa & silinder hidrolik (Power Balance)`: `∑P_in = ∑P_out + ∑P_loss + dE_stored/dt`, `P = Tω = F_cyl v_cyl`
+    Sertakan tautan keluar ke situs live VirtMech-Lab (`target="_blank" rel="noopener noreferrer"`).
 
 ## 5. Modul Visualisasi Interaktif (Statis, Bukan Auto-Animasi)
 
@@ -122,7 +123,7 @@ src/
     storage.js          # wrapper aman localStorage untuk progres bab & kuis
   data/
     chapters.js         # konten murni Bab 0–9 + preset grafik + soal prediksi
-    bridge.js           # tabel pemetaan rumus ke 5 skenario Mechanical-Lab
+    bridge.js           # tabel pemetaan rumus ke 6 skenario VirtMech-Lab
     texFallback.js      # fallback HTML/CSS bila KaTeX gagal
   math/
     calculus.js         # fungsi murni kurva, turunan, Riemann (kiri/tengah/kanan), series Chart.js, easing tipis
@@ -136,7 +137,7 @@ src/
     Sidebar.jsx         # navigasi Bab 0–9 + kontrol lab + progres belajar
     MobileChrome.jsx    # header sticky & navigasi chip responsif
     ChapterView.jsx     # pembaca teori statis (tipografi nyaman, tombol "Coba di grafik", soal prediksi)
-    BridgeTable.jsx     # tabel jembatan ke Mechanical-Lab
+    BridgeTable.jsx     # tabel jembatan ke VirtMech-Lab
     LabCanvas.jsx       # pembungkus canvas + legenda + tooltip role="status"
     PairedChart.jsx     # bingkai Chart.js pasangan
     KpiStrip.jsx
@@ -165,5 +166,5 @@ src/
    - Hover (desktop) & ketuk (mobile) elemen kanvas memunculkan tooltip lalu hilang saat keluar / ketuk area kosong.
    - `0` `.katex-error`, `0` console error, `0` uncaught exception, `0` request gagal (`>= 400`).
    - Tidak ada overflow horizontal pada `320px`, `360px`, `390px`, `1440px`.
-4. Sertakan `README.md` berbahasa Indonesia yang menjelaskan cara menjalankan lokal, build, test, dan tautan ke Mechanical-Lab.
+4. Sertakan `README.md` berbahasa Indonesia yang menjelaskan cara menjalankan lokal, build, test, dan tautan ke VirtMech-Lab.
 ```

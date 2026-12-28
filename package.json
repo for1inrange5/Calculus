@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Calculus-Lab — buku teori interaktif kalkulus berbahasa Indonesia, pendamping Mechanical-Lab.",
+  "description": "Calculus-Lab — buku teori interaktif kalkulus berbahasa Indonesia, pendamping VirtMech-Lab (simulasi Control Volume, Control Surface, neraca massa, Momentum Flow, dan Power Balance).",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
